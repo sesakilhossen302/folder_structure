@@ -27,7 +27,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return ScreenUtilInit(
         designSize: const Size(375, 812),
-    child: GetMaterialApp(
+    child:GetMaterialApp(
     debugShowCheckedModeBanner:false,
     // locale: const Locale("en","US"),
     // translations: Language(),

@@ -7,6 +7,11 @@
 // import '../../../Utils/AppIcons/app_icons.dart';
 //
 //
+
+
+//final GlobalKey<ScaffoldState> _scaffoldKey = GlobalKey<ScaffoldState>();
+
+
 // class NavBar extends StatefulWidget {
 //   final int currentIndex;
 //    //bool drware=false;
