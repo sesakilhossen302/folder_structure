@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 
 class SplashScreen extends StatefulWidget {
+
+
+  //tfuk0u9999999999999999999999999999999p
   const SplashScreen({super.key});
 
   @override
